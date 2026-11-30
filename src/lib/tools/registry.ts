@@ -16,6 +16,7 @@ import {
   FileCog,
   FileCheck,
   FileDigit,
+  FileDiff,
   FileDown,
   FileJson,
   FileLock,
@@ -96,7 +97,7 @@ export const TOOLS: Tool[] = [
     category: "Formatting",
     icon: Braces,
     keywords: ["json", "beautify", "pretty print", "minify", "validate", "lint"],
-    related: ["yaml-json-converter", "base64-encoder-decoder", "jwt-decoder", "csv-json-converter", "json-to-typescript", "json-escape-unescape", "curl-to-fetch", "json-pointer"],
+    related: ["yaml-json-converter", "base64-encoder-decoder", "jwt-decoder", "csv-json-converter", "json-to-typescript", "json-escape-unescape", "curl-to-fetch", "json-pointer", "json-patch"],
     phase: 1,
   },
   {
@@ -772,7 +773,20 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Crosshair,
     keywords: ["json pointer", "rfc 6901", "json patch", "$ref", "openapi", "json schema", "json path", "uri fragment", "~1", "~0"],
-    related: ["json-formatter", "json-to-typescript", "yaml-json-converter", "json-escape-unescape"],
+    related: ["json-formatter", "json-to-typescript", "yaml-json-converter", "json-escape-unescape", "json-patch"],
+    phase: 3,
+  },
+  {
+    slug: "json-patch",
+    name: "JSON Patch Tester",
+    seoTitle: "JSON Patch Tester — Apply RFC 6902 Patches Online",
+    tagline: "Apply a JSON Patch to a document and see the result",
+    description:
+      "Apply JSON Patch (RFC 6902) operations — add, remove, replace, move, copy, test — to a JSON document and see the result or the exact failing step. Runs in your browser.",
+    category: "Text & Data",
+    icon: FileDiff,
+    keywords: ["json patch", "rfc 6902", "json-patch+json", "http patch", "kubectl patch", "add", "remove", "replace", "move", "copy", "test", "json pointer"],
+    related: ["json-pointer", "json-formatter", "diff-checker", "yaml-json-converter"],
     phase: 3,
   },
 ];
