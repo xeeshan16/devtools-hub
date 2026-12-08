@@ -4,6 +4,7 @@ import { contentDispositionParserContent } from "./content-disposition-parser";
 import { forwardedHeaderParserContent } from "./forwarded-header-parser";
 import { jsonPointerContent } from "./json-pointer";
 import { jsonPatchContent } from "./json-patch";
+import { jsonMergePatchContent } from "./json-merge-patch";
 import { base32Content } from "./base32-encoder-decoder";
 import { basicAuthContent } from "./basic-auth-header";
 import { base64Content } from "./base64-encoder-decoder";
@@ -89,6 +90,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
   "forwarded-header-parser": forwardedHeaderParserContent,
   "json-pointer": jsonPointerContent,
   "json-patch": jsonPatchContent,
+  "json-merge-patch": jsonMergePatchContent,
   "basic-auth-header": basicAuthContent,
   "html-entity-encoder-decoder": htmlEntitiesContent,
   "color-converter": colorConverterContent,

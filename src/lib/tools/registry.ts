@@ -25,6 +25,7 @@ import {
   Fingerprint,
   Globe,
   GitCompare,
+  GitMerge,
   HardDrive,
   Hourglass,
   Hash,
@@ -97,7 +98,7 @@ export const TOOLS: Tool[] = [
     category: "Formatting",
     icon: Braces,
     keywords: ["json", "beautify", "pretty print", "minify", "validate", "lint"],
-    related: ["yaml-json-converter", "base64-encoder-decoder", "jwt-decoder", "csv-json-converter", "json-to-typescript", "json-escape-unescape", "curl-to-fetch", "json-pointer", "json-patch"],
+    related: ["yaml-json-converter", "base64-encoder-decoder", "jwt-decoder", "csv-json-converter", "json-to-typescript", "json-escape-unescape", "curl-to-fetch", "json-pointer", "json-patch", "json-merge-patch"],
     phase: 1,
   },
   {
@@ -786,7 +787,20 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: FileDiff,
     keywords: ["json patch", "rfc 6902", "json-patch+json", "http patch", "kubectl patch", "add", "remove", "replace", "move", "copy", "test", "json pointer"],
-    related: ["json-pointer", "json-formatter", "diff-checker", "yaml-json-converter"],
+    related: ["json-pointer", "json-formatter", "diff-checker", "yaml-json-converter", "json-merge-patch"],
+    phase: 3,
+  },
+  {
+    slug: "json-merge-patch",
+    name: "JSON Merge Patch Tester",
+    seoTitle: "JSON Merge Patch Tester — Apply RFC 7396 Patches Online",
+    tagline: "Merge a partial JSON document into another and see the result",
+    description:
+      "Apply a JSON Merge Patch (RFC 7396) to a JSON document: changed members overwrite, nested objects merge and null removes a member. Shows what was set and removed.",
+    category: "Text & Data",
+    icon: GitMerge,
+    keywords: ["json merge patch", "rfc 7396", "merge-patch+json", "http patch", "kubectl patch", "partial update", "null delete", "deep merge"],
+    related: ["json-patch", "json-formatter", "diff-checker", "json-pointer"],
     phase: 3,
   },
 ];
