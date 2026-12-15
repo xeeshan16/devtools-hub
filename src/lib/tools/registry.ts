@@ -13,6 +13,7 @@ import {
   Cookie,
   Crosshair,
   DatabaseZap,
+  FileCode,
   FileCog,
   FileCheck,
   FileDigit,
@@ -501,7 +502,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Globe,
     keywords: ["http", "status code", "response code", "404", "500", "403", "401", "429", "rfc 9110", "error code", "redirect", "rest api"],
-    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser"],
+    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser"],
     phase: 3,
   },
   {
@@ -514,7 +515,7 @@ export const TOOLS: Tool[] = [
     category: "Formatting",
     icon: Terminal,
     keywords: ["curl", "fetch", "convert curl", "curl to javascript", "curl to js", "copy as curl", "http request", "api", "node fetch", "rest"],
-    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser"],
+    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser"],
     phase: 3,
   },
   {
@@ -735,7 +736,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Handshake,
     keywords: ["accept header", "content negotiation", "q value", "quality value", "accept-language", "accept-encoding", "accept-charset", "mime type", "rfc 9110", "406 not acceptable", "gzip br"],
-    related: ["http-status-codes", "curl-to-fetch", "cache-control-parser", "link-header-parser", "content-disposition-parser"],
+    related: ["http-status-codes", "curl-to-fetch", "cache-control-parser", "link-header-parser", "content-disposition-parser", "content-type-parser"],
     phase: 3,
   },
   {
@@ -748,7 +749,20 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: FileDown,
     keywords: ["content-disposition", "filename*", "attachment", "inline", "download file name", "rfc 6266", "rfc 8187", "form-data", "multipart", "utf-8 filename", "save as"],
-    related: ["http-status-codes", "curl-to-fetch", "url-encoder-decoder", "accept-header-parser", "link-header-parser"],
+    related: ["http-status-codes", "curl-to-fetch", "url-encoder-decoder", "accept-header-parser", "link-header-parser", "content-type-parser"],
+    phase: 3,
+  },
+  {
+    slug: "content-type-parser",
+    name: "Content-Type Parser",
+    seoTitle: "Content-Type Header Parser — MIME Type, Charset, Boundary",
+    tagline: "Break a Content-Type header into media type, charset and boundary",
+    description:
+      "Parse Content-Type headers (RFC 9110): media type, +json suffix, charset, multipart boundary and parameters, with warnings for mistakes clients mis-decode. Runs in your browser.",
+    category: "Text & Data",
+    icon: FileCode,
+    keywords: ["content-type", "mime type", "media type", "charset", "boundary", "multipart/form-data", "application/json", "rfc 9110", "415 unsupported media type", "+json"],
+    related: ["accept-header-parser", "content-disposition-parser", "http-status-codes", "curl-to-fetch"],
     phase: 3,
   },
   {

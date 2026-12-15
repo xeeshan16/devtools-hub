@@ -1,6 +1,7 @@
 import type { ToolContent } from "@/content/types";
 import { acceptHeaderParserContent } from "./accept-header-parser";
 import { contentDispositionParserContent } from "./content-disposition-parser";
+import { contentTypeParserContent } from "./content-type-parser";
 import { forwardedHeaderParserContent } from "./forwarded-header-parser";
 import { jsonPointerContent } from "./json-pointer";
 import { jsonPatchContent } from "./json-patch";
@@ -87,6 +88,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
   "link-header-parser": linkHeaderParserContent,
   "accept-header-parser": acceptHeaderParserContent,
   "content-disposition-parser": contentDispositionParserContent,
+  "content-type-parser": contentTypeParserContent,
   "forwarded-header-parser": forwardedHeaderParserContent,
   "json-pointer": jsonPointerContent,
   "json-patch": jsonPatchContent,
