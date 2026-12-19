@@ -54,6 +54,7 @@ import {
   Table2,
   Tags,
   Terminal,
+  Waypoints,
   WholeWord,
   type LucideIcon,
 } from "lucide-react";
@@ -502,7 +503,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Globe,
     keywords: ["http", "status code", "response code", "404", "500", "403", "401", "429", "rfc 9110", "error code", "redirect", "rest api"],
-    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser"],
+    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser"],
     phase: 3,
   },
   {
@@ -515,7 +516,7 @@ export const TOOLS: Tool[] = [
     category: "Formatting",
     icon: Terminal,
     keywords: ["curl", "fetch", "convert curl", "curl to javascript", "curl to js", "copy as curl", "http request", "api", "node fetch", "rest"],
-    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser"],
+    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser"],
     phase: 3,
   },
   {
@@ -775,7 +776,20 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Route,
     keywords: ["forwarded", "x-forwarded-for", "x-forwarded-proto", "x-forwarded-host", "client ip", "reverse proxy", "load balancer", "rfc 7239", "real ip", "proxy chain", "ipv6"],
-    related: ["http-status-codes", "subnet-calculator", "url-parser", "curl-to-fetch", "accept-header-parser"],
+    related: ["http-status-codes", "subnet-calculator", "url-parser", "curl-to-fetch", "accept-header-parser", "traceparent-parser"],
+    phase: 3,
+  },
+  {
+    slug: "traceparent-parser",
+    name: "Traceparent Parser",
+    seoTitle: "Traceparent Parser — W3C Trace Context & tracestate",
+    tagline: "Decode a traceparent header into trace id, parent id and flags",
+    description:
+      "Parse and validate W3C Trace Context headers: trace id, parent span id and sampled flag from traceparent, plus vendor entries from tracestate. Runs in your browser.",
+    category: "Text & Data",
+    icon: Waypoints,
+    keywords: ["traceparent", "tracestate", "trace context", "w3c", "opentelemetry", "otel", "distributed tracing", "trace id", "span id", "parent id", "sampled"],
+    related: ["forwarded-header-parser", "http-status-codes", "curl-to-fetch", "text-hex-converter"],
     phase: 3,
   },
   {
