@@ -46,6 +46,7 @@ import {
   RectangleEllipsis,
   Regex,
   ScanSearch,
+  Server,
   Sheet,
   ShieldAlert,
   ShieldCheck,
@@ -403,6 +404,19 @@ export const TOOLS: Tool[] = [
     phase: 3,
   },
   {
+    slug: "ipv6-expander",
+    name: "IPv6 Expander & Compressor",
+    seoTitle: "IPv6 Expander & Compressor — RFC 5952, PTR & Prefix",
+    tagline: "Expand, compress and classify an IPv6 address",
+    description:
+      "Expand an IPv6 address to all eight groups or compress it to RFC 5952 canonical form, with its ip6.arpa PTR name, address type and prefix range. Runs in your browser.",
+    category: "Text & Data",
+    icon: Server,
+    keywords: ["ipv6", "ip address", "expand", "compress", "shorten", "canonical", "rfc 5952", "ip6.arpa", "reverse dns", "ptr", "prefix", "cidr", "link-local", "zone id", "ipv4-mapped"],
+    related: ["subnet-calculator", "forwarded-header-parser", "url-parser", "number-base-converter"],
+    phase: 3,
+  },
+  {
     slug: "subnet-calculator",
     name: "Subnet Calculator",
     seoTitle: "IPv4 Subnet Calculator — CIDR, Netmask & Host Range",
@@ -412,7 +426,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Network,
     keywords: ["subnet", "cidr", "ipv4", "ip address", "netmask", "subnet mask", "wildcard mask", "broadcast", "network address", "host range", "prefix"],
-    related: ["number-base-converter", "url-parser", "chmod-calculator", "data-size-converter"],
+    related: ["number-base-converter", "url-parser", "chmod-calculator", "data-size-converter", "ipv6-expander"],
     phase: 3,
   },
   {
@@ -776,7 +790,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Route,
     keywords: ["forwarded", "x-forwarded-for", "x-forwarded-proto", "x-forwarded-host", "client ip", "reverse proxy", "load balancer", "rfc 7239", "real ip", "proxy chain", "ipv6"],
-    related: ["http-status-codes", "subnet-calculator", "url-parser", "curl-to-fetch", "accept-header-parser", "traceparent-parser"],
+    related: ["http-status-codes", "subnet-calculator", "url-parser", "curl-to-fetch", "accept-header-parser", "traceparent-parser", "ipv6-expander"],
     phase: 3,
   },
   {
