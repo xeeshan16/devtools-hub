@@ -3,6 +3,7 @@ import { acceptHeaderParserContent } from "./accept-header-parser";
 import { contentDispositionParserContent } from "./content-disposition-parser";
 import { contentTypeParserContent } from "./content-type-parser";
 import { forwardedHeaderParserContent } from "./forwarded-header-parser";
+import { serverTimingParserContent } from "./server-timing-parser";
 import { traceparentParserContent } from "./traceparent-parser";
 import { ipv6ExpanderContent } from "./ipv6-expander";
 import { jsonPointerContent } from "./json-pointer";
@@ -93,6 +94,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
   "content-type-parser": contentTypeParserContent,
   "forwarded-header-parser": forwardedHeaderParserContent,
   "traceparent-parser": traceparentParserContent,
+  "server-timing-parser": serverTimingParserContent,
   "ipv6-expander": ipv6ExpanderContent,
   "json-pointer": jsonPointerContent,
   "json-patch": jsonPatchContent,

@@ -55,6 +55,7 @@ import {
   Table2,
   Tags,
   Terminal,
+  Timer,
   Waypoints,
   WholeWord,
   type LucideIcon,
@@ -517,7 +518,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Globe,
     keywords: ["http", "status code", "response code", "404", "500", "403", "401", "429", "rfc 9110", "error code", "redirect", "rest api"],
-    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser"],
+    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser"],
     phase: 3,
   },
   {
@@ -530,7 +531,7 @@ export const TOOLS: Tool[] = [
     category: "Formatting",
     icon: Terminal,
     keywords: ["curl", "fetch", "convert curl", "curl to javascript", "curl to js", "copy as curl", "http request", "api", "node fetch", "rest"],
-    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser"],
+    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser"],
     phase: 3,
   },
   {
@@ -803,7 +804,20 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Waypoints,
     keywords: ["traceparent", "tracestate", "trace context", "w3c", "opentelemetry", "otel", "distributed tracing", "trace id", "span id", "parent id", "sampled"],
-    related: ["forwarded-header-parser", "http-status-codes", "curl-to-fetch", "text-hex-converter"],
+    related: ["forwarded-header-parser", "http-status-codes", "curl-to-fetch", "text-hex-converter", "server-timing-parser"],
+    phase: 3,
+  },
+  {
+    slug: "server-timing-parser",
+    name: "Server-Timing Parser",
+    seoTitle: "Server-Timing Header Parser — Backend Durations & Metrics",
+    tagline: "Break a Server-Timing header into metrics, durations and descriptions",
+    description:
+      "Parse Server-Timing headers (W3C): each metric's dur in milliseconds and desc, with warnings where browsers read the header differently. Runs in your browser.",
+    category: "Text & Data",
+    icon: Timer,
+    keywords: ["server-timing", "server timing", "dur", "desc", "backend timing", "performance", "devtools", "timing-allow-origin", "serverTiming", "ttfb", "w3c"],
+    related: ["traceparent-parser", "http-status-codes", "curl-to-fetch", "cache-control-parser"],
     phase: 3,
   },
   {
