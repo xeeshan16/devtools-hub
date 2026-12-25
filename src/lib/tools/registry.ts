@@ -33,6 +33,7 @@ import {
   Handshake,
   KeyRound,
   KeySquare,
+  Languages,
   LetterText,
   Link,
   LockKeyhole,
@@ -401,7 +402,20 @@ export const TOOLS: Tool[] = [
     category: "Encoding",
     icon: ListTree,
     keywords: ["url", "parse", "query string", "query parameters", "hostname", "port", "path", "fragment", "uri", "new URL"],
-    related: ["url-encoder-decoder", "html-entity-encoder-decoder", "regex-tester", "subnet-calculator", "http-status-codes", "curl-to-fetch", "query-string-json-converter", "link-header-parser"],
+    related: ["url-encoder-decoder", "html-entity-encoder-decoder", "regex-tester", "subnet-calculator", "http-status-codes", "curl-to-fetch", "query-string-json-converter", "link-header-parser", "punycode-converter"],
+    phase: 3,
+  },
+  {
+    slug: "punycode-converter",
+    name: "Punycode Converter",
+    seoTitle: "Punycode Converter — IDN to xn-- ASCII & Back",
+    tagline: "Convert an internationalized domain name to and from xn-- Punycode",
+    description:
+      "Convert internationalized domain names between Unicode and xn-- Punycode (RFC 3492), label by label, with warnings for look-alike mixed-script names. Runs in your browser.",
+    category: "Encoding",
+    icon: Languages,
+    keywords: ["punycode", "idn", "idna", "xn--", "internationalized domain name", "unicode domain", "a-label", "u-label", "homograph", "rfc 3492", "domain"],
+    related: ["url-parser", "unicode-inspector", "url-encoder-decoder", "ipv6-expander"],
     phase: 3,
   },
   {
@@ -492,7 +506,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: ScanSearch,
     keywords: ["unicode", "code point", "zero width space", "invisible characters", "hidden characters", "utf-8", "utf-16", "nbsp", "bom", "emoji", "grapheme", "character inspector"],
-    related: ["json-escape-unescape", "html-entity-encoder-decoder", "url-encoder-decoder", "diff-checker", "token-counter", "slug-generator", "text-hex-converter", "word-counter"],
+    related: ["json-escape-unescape", "html-entity-encoder-decoder", "url-encoder-decoder", "diff-checker", "token-counter", "slug-generator", "text-hex-converter", "word-counter", "punycode-converter"],
     phase: 3,
   },
   {
