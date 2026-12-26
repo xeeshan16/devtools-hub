@@ -47,6 +47,7 @@ import {
   RectangleEllipsis,
   Regex,
   ScanSearch,
+  Scissors,
   Server,
   Sheet,
   ShieldAlert,
@@ -532,7 +533,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Globe,
     keywords: ["http", "status code", "response code", "404", "500", "403", "401", "429", "rfc 9110", "error code", "redirect", "rest api"],
-    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser"],
+    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser"],
     phase: 3,
   },
   {
@@ -545,7 +546,7 @@ export const TOOLS: Tool[] = [
     category: "Formatting",
     icon: Terminal,
     keywords: ["curl", "fetch", "convert curl", "curl to javascript", "curl to js", "copy as curl", "http request", "api", "node fetch", "rest"],
-    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser"],
+    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser"],
     phase: 3,
   },
   {
@@ -832,6 +833,19 @@ export const TOOLS: Tool[] = [
     icon: Timer,
     keywords: ["server-timing", "server timing", "dur", "desc", "backend timing", "performance", "devtools", "timing-allow-origin", "serverTiming", "ttfb", "w3c"],
     related: ["traceparent-parser", "http-status-codes", "curl-to-fetch", "cache-control-parser"],
+    phase: 3,
+  },
+  {
+    slug: "range-header-parser",
+    name: "Range Header Parser",
+    seoTitle: "HTTP Range Header Parser — Byte Ranges & Content-Range",
+    tagline: "See the bytes a Range header asks for and the 206 or 416 a server sends back",
+    description:
+      "Parse HTTP Range headers (RFC 9110): byte ranges, suffix ranges and the Content-Range, 206 or 416 a server returns for a given file length. Runs in your browser.",
+    category: "Text & Data",
+    icon: Scissors,
+    keywords: ["range", "range header", "byte range", "content-range", "206", "416", "partial content", "range not satisfiable", "accept-ranges", "multipart/byteranges", "resume download", "rfc 9110"],
+    related: ["http-status-codes", "curl-to-fetch", "content-disposition-parser", "cache-control-parser", "data-size-converter"],
     phase: 3,
   },
   {
