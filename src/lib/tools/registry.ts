@@ -13,6 +13,7 @@ import {
   Cookie,
   Crosshair,
   DatabaseZap,
+  DoorClosedLocked,
   FileCode,
   FileCog,
   FileCheck,
@@ -533,7 +534,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Globe,
     keywords: ["http", "status code", "response code", "404", "500", "403", "401", "429", "rfc 9110", "error code", "redirect", "rest api"],
-    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser"],
+    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser", "www-authenticate-parser"],
     phase: 3,
   },
   {
@@ -546,7 +547,7 @@ export const TOOLS: Tool[] = [
     category: "Formatting",
     icon: Terminal,
     keywords: ["curl", "fetch", "convert curl", "curl to javascript", "curl to js", "copy as curl", "http request", "api", "node fetch", "rest"],
-    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser"],
+    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser", "www-authenticate-parser"],
     phase: 3,
   },
   {
@@ -689,7 +690,7 @@ export const TOOLS: Tool[] = [
     category: "Encoding",
     icon: LockKeyhole,
     keywords: ["basic auth", "authorization header", "http basic", "rfc 7617", "username password", "base64", "401", "proxy-authorization", "curl -u", "credentials"],
-    related: ["base64-encoder-decoder", "jwt-decoder", "curl-to-fetch", "http-status-codes", "cookie-parser"],
+    related: ["base64-encoder-decoder", "jwt-decoder", "curl-to-fetch", "http-status-codes", "cookie-parser", "www-authenticate-parser"],
     phase: 3,
   },
   {
@@ -846,6 +847,19 @@ export const TOOLS: Tool[] = [
     icon: Scissors,
     keywords: ["range", "range header", "byte range", "content-range", "206", "416", "partial content", "range not satisfiable", "accept-ranges", "multipart/byteranges", "resume download", "rfc 9110"],
     related: ["http-status-codes", "curl-to-fetch", "content-disposition-parser", "cache-control-parser", "data-size-converter"],
+    phase: 3,
+  },
+  {
+    slug: "www-authenticate-parser",
+    name: "WWW-Authenticate Parser",
+    seoTitle: "WWW-Authenticate Parser — Basic, Bearer & Digest",
+    tagline: "Split WWW-Authenticate challenges into schemes and parameters, with Bearer errors explained",
+    description:
+      "Parse WWW-Authenticate and Proxy-Authenticate headers (RFC 9110): every challenge's scheme and parameters, Bearer error codes and Basic and Digest checks. Runs in your browser.",
+    category: "Text & Data",
+    icon: DoorClosedLocked,
+    keywords: ["www-authenticate", "proxy-authenticate", "401", "407", "auth challenge", "bearer", "invalid_token", "insufficient_scope", "basic auth", "digest", "realm", "negotiate", "dpop", "rfc 9110", "rfc 6750"],
+    related: ["basic-auth-header", "jwt-decoder", "http-status-codes", "curl-to-fetch", "cookie-parser"],
     phase: 3,
   },
   {

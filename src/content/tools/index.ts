@@ -5,6 +5,7 @@ import { contentTypeParserContent } from "./content-type-parser";
 import { forwardedHeaderParserContent } from "./forwarded-header-parser";
 import { serverTimingParserContent } from "./server-timing-parser";
 import { rangeHeaderParserContent } from "./range-header-parser";
+import { wwwAuthenticateParserContent } from "./www-authenticate-parser";
 import { traceparentParserContent } from "./traceparent-parser";
 import { ipv6ExpanderContent } from "./ipv6-expander";
 import { punycodeConverterContent } from "./punycode-converter";
@@ -98,6 +99,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
   "traceparent-parser": traceparentParserContent,
   "server-timing-parser": serverTimingParserContent,
   "range-header-parser": rangeHeaderParserContent,
+  "www-authenticate-parser": wwwAuthenticateParserContent,
   "ipv6-expander": ipv6ExpanderContent,
   "punycode-converter": punycodeConverterContent,
   "json-pointer": jsonPointerContent,
