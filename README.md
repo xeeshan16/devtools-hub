@@ -22,7 +22,7 @@ Every tool page also ships worked examples and an FAQ, which double as `FAQPage`
 
 - **Privacy by construction.** Tool logic lives in pure functions under `src/lib/tools/`. There is no API route that receives user input, so there is no server-side code path that could log it.
 - **Logic separated from UI.** Each tool is a pure function with its own unit tests, wrapped by a thin React component. The interesting behaviour (parsing, encoding, error positions) is tested without a browser.
-- **One registry drives everything.** `src/lib/tools/registry.ts` is the single source for names, SEO titles, categories, related tools, the sitemap and the command palette. A registry test fails if a tool is missing its route, its explainer content, or points at a related tool that doesn't exist.
+- **One registry drives everything.** `src/lib/tools/registry.ts` is the single source for names, SEO titles, categories, related tools, the sitemap and the command palette. A registry test fails if a tool is missing its route, its explainer content, or points at a related tool that doesn't exist. A metadata test checks that every route's `SLUG` matches its directory and that its canonical URL, Open Graph and Twitter tags come from that tool's entry.
 - **Structured content, not MDX.** Examples and FAQs are typed data (`src/content/tools/`), so the rendered page and the JSON-LD can never drift apart.
 
 ## Project structure
@@ -64,7 +64,7 @@ Copy `.env.example` to `.env.local` to override the canonical site URL, for exam
 2. Add the UI in `src/components/tools/impl/<Name>Tool.tsx`.
 3. Register it in `src/lib/tools/registry.ts` and add its content in `src/content/tools/<slug>.ts`.
 4. Create `src/app/tools/<slug>/page.tsx` (copy an existing one; it is four lines of wiring).
-5. Run `npm test`. The registry test tells you if any of the wiring is missing.
+5. Run `npm test`. The registry and metadata tests tell you if any of the wiring is missing, including a copied page that still has the old `SLUG`.
 
 ## Continuous integration
 
