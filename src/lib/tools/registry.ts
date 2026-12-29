@@ -43,6 +43,7 @@ import {
   ListTree,
   Network,
   Palette,
+  Parentheses,
   Route,
   Quote,
   RectangleEllipsis,
@@ -534,7 +535,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Globe,
     keywords: ["http", "status code", "response code", "404", "500", "403", "401", "429", "rfc 9110", "error code", "redirect", "rest api"],
-    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser", "www-authenticate-parser"],
+    related: ["url-parser", "jwt-decoder", "timestamp-converter", "regex-tester", "curl-to-fetch", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser", "www-authenticate-parser", "structured-field-parser"],
     phase: 3,
   },
   {
@@ -547,7 +548,7 @@ export const TOOLS: Tool[] = [
     category: "Formatting",
     icon: Terminal,
     keywords: ["curl", "fetch", "convert curl", "curl to javascript", "curl to js", "copy as curl", "http request", "api", "node fetch", "rest"],
-    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser", "www-authenticate-parser"],
+    related: ["json-to-typescript", "url-parser", "http-status-codes", "json-formatter", "cookie-parser", "basic-auth-header", "cache-control-parser", "csp-parser", "hsts-parser", "permissions-policy-parser", "link-header-parser", "accept-header-parser", "content-disposition-parser", "forwarded-header-parser", "content-type-parser", "traceparent-parser", "server-timing-parser", "range-header-parser", "www-authenticate-parser", "structured-field-parser"],
     phase: 3,
   },
   {
@@ -742,7 +743,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: CameraOff,
     keywords: ["permissions-policy", "feature-policy", "camera", "microphone", "geolocation", "iframe allow", "browsing-topics", "security headers", "structured fields", "allowlist"],
-    related: ["csp-parser", "hsts-parser", "cookie-parser", "http-status-codes", "curl-to-fetch"],
+    related: ["csp-parser", "hsts-parser", "cookie-parser", "http-status-codes", "curl-to-fetch", "structured-field-parser"],
     phase: 3,
   },
   {
@@ -860,6 +861,19 @@ export const TOOLS: Tool[] = [
     icon: DoorClosedLocked,
     keywords: ["www-authenticate", "proxy-authenticate", "401", "407", "auth challenge", "bearer", "invalid_token", "insufficient_scope", "basic auth", "digest", "realm", "negotiate", "dpop", "rfc 9110", "rfc 6750"],
     related: ["basic-auth-header", "jwt-decoder", "http-status-codes", "curl-to-fetch", "cookie-parser"],
+    phase: 3,
+  },
+  {
+    slug: "structured-field-parser",
+    name: "Structured Field Parser",
+    seoTitle: "HTTP Structured Field Parser — RFC 9651 Validator",
+    tagline: "Parse and validate RFC 9651 structured header values: lists, dictionaries and items",
+    description:
+      "Parse HTTP structured field values (RFC 9651) such as Priority, Cache-Status and Content-Digest: types, parameters, errors by position and the canonical form. Runs in your browser.",
+    category: "Text & Data",
+    icon: Parentheses,
+    keywords: ["structured fields", "structured headers", "rfc 9651", "rfc 8941", "sf-list", "sf-dictionary", "priority header", "cache-status", "content-digest", "sec-ch-ua", "signature-input", "http header validator"],
+    related: ["permissions-policy-parser", "cache-control-parser", "http-status-codes", "curl-to-fetch", "base64-encoder-decoder"],
     phase: 3,
   },
   {
