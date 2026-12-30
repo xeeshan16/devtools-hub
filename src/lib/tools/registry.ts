@@ -34,6 +34,7 @@ import {
   Handshake,
   KeyRound,
   KeySquare,
+  Landmark,
   Languages,
   LetterText,
   Link,
@@ -210,7 +211,7 @@ export const TOOLS: Tool[] = [
     category: "Generators",
     icon: ShieldCheck,
     keywords: ["hash", "sha256", "sha-256", "sha1", "sha512", "checksum", "digest", "sri", "integrity"],
-    related: ["base64-encoder-decoder", "password-generator", "jwt-encoder", "number-base-converter", "hmac-generator", "csp-parser", "sri-hash-generator"],
+    related: ["base64-encoder-decoder", "password-generator", "jwt-encoder", "number-base-converter", "hmac-generator", "csp-parser", "sri-hash-generator", "iban-validator"],
     phase: 3,
   },
   {
@@ -249,7 +250,7 @@ export const TOOLS: Tool[] = [
     category: "Encoding",
     icon: Calculator,
     keywords: ["binary", "hex", "hexadecimal", "octal", "decimal", "radix", "base converter", "bigint"],
-    related: ["base64-encoder-decoder", "hash-generator", "timestamp-converter", "color-converter", "chmod-calculator", "subnet-calculator", "data-size-converter", "text-hex-converter"],
+    related: ["base64-encoder-decoder", "hash-generator", "timestamp-converter", "color-converter", "chmod-calculator", "subnet-calculator", "data-size-converter", "text-hex-converter", "iban-validator"],
     phase: 3,
   },
   {
@@ -262,7 +263,7 @@ export const TOOLS: Tool[] = [
     category: "Text & Data",
     icon: Regex,
     keywords: ["regex", "regexp", "regular expression", "match", "capture", "replace"],
-    related: ["json-formatter", "timestamp-converter", "cron-parser", "url-parser", "semver-checker", "http-status-codes"],
+    related: ["json-formatter", "timestamp-converter", "cron-parser", "url-parser", "semver-checker", "http-status-codes", "iban-validator"],
     phase: 2,
   },
   {
@@ -913,6 +914,19 @@ export const TOOLS: Tool[] = [
     icon: GitMerge,
     keywords: ["json merge patch", "rfc 7396", "merge-patch+json", "http patch", "kubectl patch", "partial update", "null delete", "deep merge"],
     related: ["json-patch", "json-formatter", "diff-checker", "json-pointer"],
+    phase: 3,
+  },
+  {
+    slug: "iban-validator",
+    name: "IBAN Validator",
+    seoTitle: "IBAN Validator — Check IBAN Numbers & Check Digits",
+    tagline: "Check an IBAN's country, length and MOD 97 check digits",
+    description:
+      "Validate IBANs (ISO 13616): country, length and MOD 97 check digits, with the digits a BBAN needs and fixes for swapped characters. Runs in your browser.",
+    category: "Text & Data",
+    icon: Landmark,
+    keywords: ["iban", "iban checker", "bank account", "check digits", "mod 97", "iso 13616", "iso 7064", "bban", "sepa", "swift", "payments", "test data"],
+    related: ["number-base-converter", "regex-tester", "hash-generator"],
     phase: 3,
   },
 ];

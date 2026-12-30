@@ -7,6 +7,7 @@ import { serverTimingParserContent } from "./server-timing-parser";
 import { rangeHeaderParserContent } from "./range-header-parser";
 import { wwwAuthenticateParserContent } from "./www-authenticate-parser";
 import { structuredFieldParserContent } from "./structured-field-parser";
+import { ibanValidatorContent } from "./iban-validator";
 import { traceparentParserContent } from "./traceparent-parser";
 import { ipv6ExpanderContent } from "./ipv6-expander";
 import { punycodeConverterContent } from "./punycode-converter";
@@ -102,6 +103,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
   "range-header-parser": rangeHeaderParserContent,
   "www-authenticate-parser": wwwAuthenticateParserContent,
   "structured-field-parser": structuredFieldParserContent,
+  "iban-validator": ibanValidatorContent,
   "ipv6-expander": ipv6ExpanderContent,
   "punycode-converter": punycodeConverterContent,
   "json-pointer": jsonPointerContent,
